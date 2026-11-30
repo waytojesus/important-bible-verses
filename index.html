@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Bible — വേദപുസ്തകം</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Serif Malayalam -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crimson: {
+              50: '#FFF5F5',
+              100: '#FFE3E3',
+              200: '#FFC9C9',
+              600: '#DC2626',
+              700: '#B91C1C',
+              800: '#991B1B',
+              900: '#7F1D1D',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            malayalam: ['Noto Serif Malayalam', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-900 font-sans antialiased">
+
+  <!-- Simple Sticky Header -->
+  <header class="sticky top-0 z-30 bg-white border-b border-crimson-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-crimson-800 text-white flex items-center justify-center font-bold text-sm">✝</span>
+        <span class="font-bold text-lg text-crimson-900 tracking-tight">Online Bible <span class="font-malayalam text-base font-semibold text-crimson-700">• വേദപുസ്തകം</span></span>
+      </a>
+
+      <nav class="flex items-center gap-5 sm:gap-7 text-sm font-semibold">
+        <a href="#old-testament" class="text-gray-700 hover:text-crimson-700 transition-colors">Old Testament</a>
+        <a href="#new-testament" class="text-gray-700 hover:text-crimson-700 transition-colors">New Testament</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME VIEW: Simple Hero + Old & New Testament Book Lists -->
+  <div id="homeView">
+    <!-- Clean Red & White Hero -->
+    <section id="top" class="bg-crimson-50/70 border-b border-crimson-100">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 text-center space-y-6">
+        <h1 class="text-3xl sm:text-4xl font-bold text-crimson-900 tracking-tight">
+          Holy Bible <span class="font-malayalam font-semibold text-crimson-700 block sm:inline mt-1 sm:mt-0">(വിശുദ്ധ വേദപുസ്തകം)</span>
+        </h1>
+        <p class="text-gray-600 max-w-xl mx-auto text-sm sm:text-base">
+          Select a Testament or choose any book below to read Scripture chapters with naturally highlighted verses.
+        </p>
+
+        <!-- Direct Old & New Testament Links -->
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+          <a href="#old-testament" class="px-6 py-3 rounded-xl bg-crimson-800 hover:bg-crimson-700 text-white font-semibold text-sm transition-colors">
+            Old Testament (പഴയനിയമം)
+          </a>
+          <a href="#new-testament" class="px-6 py-3 rounded-xl bg-white hover:bg-crimson-50 text-crimson-800 border border-crimson-300 font-semibold text-sm transition-colors">
+            New Testament (പുതിയനിയമം)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book Directory -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-12">
+
+      <!-- Old Testament Section -->
+      <section id="old-testament" class="scroll-mt-20 space-y-4">
+        <div class="border-b border-crimson-200 pb-2.5 flex items-baseline justify-between">
+          <h2 class="text-xl sm:text-2xl font-bold text-crimson-900">
+            Old Testament <span class="font-malayalam text-base sm:text-lg font-semibold text-crimson-700">(പഴയനിയമം)</span>
+          </h2>
+          <span class="text-xs text-gray-500">46 Books</span>
+        </div>
+        <div id="oldTestamentList" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5"></div>
+      </section>
+
+      <!-- New Testament Section -->
+      <section id="new-testament" class="scroll-mt-20 space-y-4">
+        <div class="border-b border-crimson-200 pb-2.5 flex items-baseline justify-between">
+          <h2 class="text-xl sm:text-2xl font-bold text-crimson-900">
+            New Testament <span class="font-malayalam text-base sm:text-lg font-semibold text-crimson-700">(പുതിയനിയമം)</span>
+          </h2>
+          <span class="text-xs text-gray-500">27 Books</span>
+        </div>
+        <div id="newTestamentList" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Simple Footer -->
+  <footer class="border-t border-crimson-100 bg-crimson-50/40 mt-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+      <span>Online Bible • വേദപുസ്തകം</span>
+      <div class="flex items-center gap-4 font-semibold text-crimson-800">
+        <a href="#old-testament" class="hover:underline">Old Testament</a>
+        <a href="#new-testament" class="hover:underline">New Testament</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const oldTestamentBooks = [
+      { id: "genesis", href: "Genesis.html", name: "Genesis — ഉല്പത്തി", chapters: 50 },
+      { id: "exodus", href: "Exodus.html", name: "Exodus — പുറപ്പാട്", chapters: 40 },
+      { id: "leviticus", href: "Leviticus.html", name: "Leviticus — ലേവ്യർ", chapters: 27 },
+      { id: "numbers", href: "Numbers.html", name: "Numbers — സംഖ്യ", chapters: 36 },
+      { id: "deuteronomy", href: "Deuteronomy.html", name: "Deuteronomy — നിയമാവർത്തനം", chapters: 34 },
+      { id: "joshua", href: "Joshua.html", name: "Joshua — ജോഷ്വ", chapters: 24 },
+      { id: "judges", href: "Judges.html", name: "Judges — ന്യായാധിപന്മാർ", chapters: 21 },
+      { id: "ruth", href: "Ruth.html", name: "Ruth — റൂത്ത്", chapters: 4 },
+      { id: "1samuel", href: "1Samuel.html", name: "1 Samuel — 1 സാമുവൽ", chapters: 31 },
+      { id: "2samuel", href: "2Samuel.html", name: "2 Samuel — 2 സാമുവൽ", chapters: 24 },
+      { id: "1kings", href: "1Kings.html", name: "1 Kings — 1 രാജാക്കന്മാർ", chapters: 22 },
+      { id: "2kings", href: "2Kings.html", name: "2 Kings — 2 രാജാക്കന്മാർ", chapters: 25 },
+      { id: "tobit", href: "Tobit.html", name: "Tobit — തോബിത്", chapters: 14 },
+      { id: "judith", href: "Judith.html", name: "Judith — യൂദിത്ത്", chapters: 16 },
+      { id: "esther", href: "Esther.html", name: "Esther — എസ്തേർ", chapters: 10 },
+      { id: "job", href: "Job.html", name: "Job — ജോബ്", chapters: 42 },
+      { id: "psalms", href: "Psalms.html", name: "Psalms — സങ്കീർത്തനങ്ങൾ", chapters: 150 },
+      { id: "proverbs", href: "Proverbs.html", name: "Proverbs — സുഭാഷിതങ്ങൾ", chapters: 31 },
+      { id: "ecclesiastes", href: "Ecclesiastes.html", name: "Ecclesiastes — സഭാപ്രസംഗകൻ", chapters: 12 },
+      { id: "wisdom", href: "Wisdom.html", name: "Wisdom — ജ്ഞാനം", chapters: 19 },
+      { id: "sirach", href: "Sirach.html", name: "Ecclesiasticus (Sirach) — പ്രഭാഷകൻ", chapters: 51 },
+      { id: "isaiah", href: "Isaiah.html", name: "Isaiah — ഏശയ്യാ", chapters: 66 },
+      { id: "jeremiah", href: "Jeremiah.html", name: "Jeremiah — ജറെമിയ", chapters: 52 },
+      { id: "ezekiel", href: "Ezekiel.html", name: "Ezekiel — എസെക്കിയേൽ", chapters: 48 },
+      { id: "daniel", href: "Daniel.html", name: "Daniel — ദാനിയേൽ", chapters: 14 }
+    ];
+
+    const newTestamentBooks = [
+      { id: "matthew", href: "Matthew.html", name: "Matthew — മത്തായി", chapters: 28 },
+      { id: "mark", href: "Mark.html", name: "Mark — മർക്കോസ്", chapters: 16 },
+      { id: "luke", href: "Luke.html", name: "Luke — ലൂക്കാ", chapters: 24 },
+      { id: "john", href: "John.html", name: "John — യോഹന്നാൻ", chapters: 21 },
+      { id: "acts", href: "Acts.html", name: "Acts — അപ്പസ്തോലപ്രവർത്തനങ്ങൾ", chapters: 28 },
+      { id: "romans", href: "Romans.html", name: "Romans — റോമാ", chapters: 16 },
+      { id: "1corinthians", href: "1Corinthians.html", name: "1 Corinthians — 1 കോറിന്തോസ്", chapters: 16 },
+      { id: "2corinthians", href: "2Corinthians.html", name: "2 Corinthians — 2 കോറിന്തോസ്", chapters: 13 },
+      { id: "galatians", href: "Galatians.html", name: "Galatians — ഗലാത്തിയ", chapters: 6 },
+      { id: "ephesians", href: "Ephesians.html", name: "Ephesians — എഫേസോസ്", chapters: 6 },
+      { id: "philippians", href: "Philippians.html", name: "Philippians — ഫിലിപ്പി", chapters: 4 },
+      { id: "colossians", href: "Colossians.html", name: "Colossians — കൊളോസോസ്", chapters: 4 },
+      { id: "hebrews", href: "Hebrews.html", name: "Hebrews — ഹെബ്രായർ", chapters: 13 },
+      { id: "james", href: "James.html", name: "James — യാക്കോബ്", chapters: 5 },
+      { id: "1peter", href: "1Peter.html", name: "1 Peter — 1 പത്രോസ്", chapters: 5 },
+      { id: "1john", href: "1John.html", name: "1 John — 1 യോഹന്നാൻ", chapters: 5 },
+      { id: "revelation", href: "Revelation.html", name: "Revelation — വെളിപാട്", chapters: 22 }
+    ];
+
+    function renderBookLinks(books) {
+      return books.map(book => `
+        <a
+          href="${book.href}"
+          class="text-left px-4 py-3 rounded-xl border border-gray-200 hover:border-crimson-400 hover:bg-crimson-50/60 transition-colors flex items-center justify-between"
+        >
+          <span class="font-medium text-sm text-gray-800 font-malayalam">${book.name}</span>
+          <span class="text-xs text-gray-400">${book.chapters}</span>
+        </a>
+      `).join('');
+    }
+
+    document.getElementById("oldTestamentList").innerHTML = renderBookLinks(oldTestamentBooks);
+    document.getElementById("newTestamentList").innerHTML = renderBookLinks(newTestamentBooks);
+  </script>
+</body>
+</html>
